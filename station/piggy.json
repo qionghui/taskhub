@@ -1,0 +1,754 @@
+{
+  "goal": {
+    "name": "青岚换iPad",
+    "amount": 4300
+  },
+  "records": [
+    {
+      "id": "mttjgpz4iun",
+      "date": "2026-09-07T11:28",
+      "amount": 1,
+      "desc": "拿牛奶"
+    },
+    {
+      "id": "mttjh8ad9xi",
+      "date": "2026-09-07T11:28",
+      "amount": 2,
+      "desc": "主动给爸爸检查作业"
+    },
+    {
+      "id": "mttjhrih03o",
+      "date": "2026-09-08T11:29",
+      "amount": 35,
+      "desc": "卖纸皮"
+    },
+    {
+      "id": "mttji22wkob",
+      "date": "2026-09-09T11:29",
+      "amount": 1,
+      "desc": "拿牛奶"
+    },
+    {
+      "id": "mttjjibdq59",
+      "date": "2026-09-09T11:30",
+      "amount": 2,
+      "desc": "临时任务：拿快递"
+    },
+    {
+      "id": "mtu4wxmtgxm",
+      "date": "2026-09-09T21:28",
+      "amount": 1,
+      "desc": "主动给爸爸检查作业"
+    },
+    {
+      "id": "mtvjtw1p187",
+      "date": "2026-09-10T21:14",
+      "amount": 1,
+      "desc": "主动给爸爸检查作业"
+    },
+    {
+      "id": "mtzur29lnub",
+      "date": "2026-09-13T21:31",
+      "amount": 1,
+      "desc": "完成任务：拿牛奶"
+    },
+    {
+      "id": "mtzut600x48",
+      "date": "2026-09-13T21:32",
+      "amount": 1,
+      "desc": "主动给爸爸检查作业"
+    },
+    {
+      "id": "mu1a7kqgo6p",
+      "date": "2026-09-14T21:31",
+      "amount": 1,
+      "desc": "主动给爸爸检查作业"
+    },
+    {
+      "id": "mu1a8lyo9u1",
+      "date": "2026-09-14T21:32",
+      "amount": 1,
+      "desc": "完成任务：拿快递"
+    },
+    {
+      "id": "mu1a8p50yyx",
+      "date": "2026-09-14T21:32",
+      "amount": 1,
+      "desc": "完成任务：拿快递"
+    },
+    {
+      "id": "mu1a8qedvh3",
+      "date": "2026-09-14T21:32",
+      "amount": 1,
+      "desc": "完成任务：拿快递"
+    },
+    {
+      "id": "mu2oun48o2r",
+      "date": "2026-09-15T21:09",
+      "amount": 5,
+      "desc": "完成任务：给弟弟换尿布"
+    },
+    {
+      "id": "mu2outubnhf",
+      "date": "2026-09-15T21:09",
+      "amount": 1,
+      "desc": "完成任务：拿牛奶"
+    },
+    {
+      "id": "mu45k61q5jt",
+      "date": "2026-09-16T21:44",
+      "amount": 5,
+      "desc": "完成任务：给弟弟换尿布"
+    },
+    {
+      "id": "mu45ka7t89q",
+      "date": "2026-09-16T21:44",
+      "amount": 1,
+      "desc": "完成任务：拿牛奶"
+    },
+    {
+      "id": "mu45kspre6q",
+      "date": "2026-09-16T21:45",
+      "amount": 2,
+      "desc": "完成任务：晾衣服"
+    },
+    {
+      "id": "mu7032nr0gb",
+      "date": "2026-09-18T21:34",
+      "amount": 5,
+      "desc": "完成任务：给弟弟换尿布"
+    },
+    {
+      "id": "mu70333hefp",
+      "date": "2026-09-18T21:34",
+      "amount": 5,
+      "desc": "完成任务：给弟弟换尿布"
+    },
+    {
+      "id": "mu7033jqmre",
+      "date": "2026-09-18T21:34",
+      "amount": 5,
+      "desc": "完成任务：给弟弟换尿布"
+    },
+    {
+      "id": "mu703hftaaa",
+      "date": "2026-09-18T21:35",
+      "amount": 2,
+      "desc": "完成任务：主动给爸爸检查作业"
+    },
+    {
+      "id": "mu703o9k2a9",
+      "date": "2026-09-18T21:35",
+      "amount": 1,
+      "desc": "完成任务：拿牛奶"
+    },
+    {
+      "id": "mu703ymov0y",
+      "date": "2026-09-18T21:35",
+      "amount": 5,
+      "desc": "完成任务：给弟弟换尿布"
+    },
+    {
+      "id": "mu705bt3t8t",
+      "date": "2026-09-18T21:36",
+      "amount": 2,
+      "desc": "完成任务：晾衣服"
+    },
+    {
+      "id": "mub99ba08cn",
+      "date": "2026-09-21T21:02",
+      "amount": 5,
+      "desc": "完成任务：给弟弟换尿布"
+    },
+    {
+      "id": "mue4mkvmznf",
+      "date": "2026-09-23T21:16",
+      "amount": 1,
+      "desc": "完成任务：拿快递"
+    },
+    {
+      "id": "mue4mlbsssx",
+      "date": "2026-09-23T21:16",
+      "amount": 1,
+      "desc": "完成任务：拿快递"
+    },
+    {
+      "id": "mue4mwevkrs",
+      "date": "2026-09-23T21:16",
+      "amount": 1,
+      "desc": "完成任务：拿牛奶"
+    },
+    {
+      "id": "mue4n1yd900",
+      "date": "2026-09-23T21:16",
+      "amount": 5,
+      "desc": "完成任务：给弟弟换尿布"
+    },
+    {
+      "id": "mujufr5fyd1",
+      "date": "2026-09-27T21:17",
+      "amount": 5,
+      "desc": "完成任务：给弟弟换尿布"
+    },
+    {
+      "id": "mujufs1s9qf",
+      "date": "2026-09-27T21:17",
+      "amount": 5,
+      "desc": "完成任务：给弟弟换尿布"
+    },
+    {
+      "id": "mujug42obuz",
+      "date": "2026-09-27T21:17",
+      "amount": 1,
+      "desc": "完成任务：拿快递"
+    },
+    {
+      "id": "mujug8nirsr",
+      "date": "2026-09-27T21:18",
+      "amount": 1,
+      "desc": "完成任务：拿牛奶"
+    },
+    {
+      "id": "mujuggmzrmh",
+      "date": "2026-09-27T21:18",
+      "amount": 5,
+      "desc": "完成任务：给弟弟换尿布"
+    },
+    {
+      "id": "mujugq7i2yk",
+      "date": "2026-09-27T21:18",
+      "amount": 5,
+      "desc": "洗碗"
+    },
+    {
+      "id": "munmmo76wsc",
+      "date": "2026-09-30T12:50",
+      "amount": 2,
+      "desc": "找玩具：弓箭"
+    },
+    {
+      "id": "munmn3jye5n",
+      "date": "2026-09-30T12:50",
+      "amount": 1,
+      "desc": "28号拿牛奶"
+    },
+    {
+      "id": "munmnh4d92j",
+      "date": "2026-09-30T12:50",
+      "amount": 1,
+      "desc": "29号拿牛奶"
+    },
+    {
+      "id": "munmnsik2m6",
+      "date": "2026-09-30T12:51",
+      "amount": 2,
+      "desc": "主动给爸爸检查作业"
+    },
+    {
+      "id": "munmo2avnyf",
+      "date": "2026-09-30T12:51",
+      "amount": 5,
+      "desc": "完成任务：给弟弟换尿布"
+    },
+    {
+      "id": "muxwx7ge9gi",
+      "date": "2026-10-07T17:36",
+      "amount": 1,
+      "desc": "完成任务：拿快递"
+    },
+    {
+      "id": "muxwx85udxo",
+      "date": "2026-10-07T17:36",
+      "amount": 1,
+      "desc": "完成任务：拿快递"
+    },
+    {
+      "id": "muxwx8rjpxn",
+      "date": "2026-10-07T17:36",
+      "amount": 1,
+      "desc": "完成任务：拿快递"
+    },
+    {
+      "id": "muxwx9sln0f",
+      "date": "2026-10-07T17:36",
+      "amount": 1,
+      "desc": "完成任务：拿快递"
+    },
+    {
+      "id": "muxwxaqu9id",
+      "date": "2026-10-07T17:36",
+      "amount": 1,
+      "desc": "完成任务：拿快递"
+    },
+    {
+      "id": "muxwxjgaey8",
+      "date": "2026-10-07T17:36",
+      "amount": 5,
+      "desc": "完成任务：给弟弟换尿布"
+    },
+    {
+      "id": "muxwxlngasr",
+      "date": "2026-10-07T17:36",
+      "amount": 1,
+      "desc": "完成任务：拿牛奶"
+    },
+    {
+      "id": "muxwyxmdzhd",
+      "date": "2026-10-07T17:37",
+      "amount": 20,
+      "desc": "查找金字塔魔方攻略"
+    },
+    {
+      "id": "mv0xrg8yzkv",
+      "date": "2026-10-09T20:22",
+      "amount": 50,
+      "desc": "金字塔魔方"
+    },
+    {
+      "id": "mv0xrt59c77",
+      "date": "2026-10-09T20:23",
+      "amount": 1,
+      "desc": "完成任务：拿快递"
+    },
+    {
+      "id": "mv0xrwrfmdo",
+      "date": "2026-10-09T20:23",
+      "amount": 1,
+      "desc": "完成任务：拿牛奶"
+    },
+    {
+      "id": "mv3uy9mc89z",
+      "date": "2026-10-11T21:27",
+      "amount": 1,
+      "desc": "完成任务：拿牛奶"
+    },
+    {
+      "id": "mv3uych41cg",
+      "date": "2026-10-11T21:27",
+      "amount": 1,
+      "desc": "完成任务：拿快递"
+    },
+    {
+      "id": "mv3uycz7stc",
+      "date": "2026-10-11T21:27",
+      "amount": 1,
+      "desc": "完成任务：拿快递"
+    },
+    {
+      "id": "mv3uylb63mj",
+      "date": "2026-10-11T21:27",
+      "amount": 1,
+      "desc": "完成任务：拿快递"
+    },
+    {
+      "id": "mv3uyo6xbs0",
+      "date": "2026-10-11T21:27",
+      "amount": 5,
+      "desc": "完成任务：给弟弟换尿布"
+    },
+    {
+      "id": "mv3uyxao275",
+      "date": "2026-10-11T21:27",
+      "amount": 5,
+      "desc": "完成任务：给弟弟换尿布"
+    },
+    {
+      "id": "mv3uz2un6t6",
+      "date": "2026-10-11T21:28",
+      "amount": 1,
+      "desc": "完成任务：拿快递"
+    },
+    {
+      "id": "mvj2rlh77ck",
+      "date": "2026-10-22T13:02",
+      "amount": 19,
+      "desc": "上周五到今天未记录"
+    },
+    {
+      "id": "mvvwviuz7jw",
+      "date": "2026-10-31T12:38",
+      "amount": 12,
+      "desc": "杂项10.27"
+    },
+    {
+      "id": "mvvwvuilwpp",
+      "date": "2026-10-31T12:39",
+      "amount": 12,
+      "desc": "拿快递10.28"
+    },
+    {
+      "id": "mvvwx7cbg8e",
+      "date": "2026-10-31T12:40",
+      "amount": 14,
+      "desc": "杂项10.29"
+    },
+    {
+      "id": "mvvwygcob3p",
+      "date": "2026-10-31T12:41",
+      "amount": 4,
+      "desc": "杂项10.30"
+    },
+    {
+      "id": "mvxvx4lqji2",
+      "date": "2026-11-01T21:47",
+      "amount": 5,
+      "desc": "11.1 牛奶1 快递4"
+    },
+    {
+      "id": "mvxw3a85rbq",
+      "date": "2026-11-01T21:52",
+      "amount": 10,
+      "desc": "11.1演讲金字塔魔方还原，非常优秀+5元"
+    },
+    {
+      "id": "mwbo25yyhd8",
+      "date": "2026-11-11T13:16",
+      "amount": 30,
+      "desc": "最近"
+    },
+    {
+      "id": "mwbo4fxt63d",
+      "date": "2026-11-11T13:18",
+      "amount": 12,
+      "desc": "购物剩余"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "mttjfeghohd",
+      "name": "拿牛奶",
+      "reward": 1,
+      "type": "daily"
+    },
+    {
+      "id": "mttjfppz3ee",
+      "name": "主动给爸爸检查作业",
+      "reward": 2,
+      "type": "daily"
+    },
+    {
+      "id": "mttjfzs0lyh",
+      "name": "拿快递",
+      "reward": 1,
+      "type": "count",
+      "target": 0
+    },
+    {
+      "id": "mu2oukhsuub",
+      "name": "给弟弟换尿布",
+      "reward": 5,
+      "type": "count",
+      "target": 0
+    },
+    {
+      "id": "mu45kq3a4ju",
+      "name": "晾衣服",
+      "reward": 2,
+      "type": "daily"
+    }
+  ],
+  "completedTasks": [
+    {
+      "taskId": "mttjfeghohd",
+      "date": "2026-09-13",
+      "reward": 1,
+      "time": "2026-09-13T21:31",
+      "recordId": "mtzur29lnub"
+    },
+    {
+      "taskId": "mttjfzs0lyh",
+      "date": "2026-09-14",
+      "reward": 1,
+      "time": "2026-09-14T21:32",
+      "recordId": "mu1a8lyo9u1"
+    },
+    {
+      "taskId": "mttjfzs0lyh",
+      "date": "2026-09-14",
+      "reward": 1,
+      "time": "2026-09-14T21:32",
+      "recordId": "mu1a8p50yyx"
+    },
+    {
+      "taskId": "mttjfzs0lyh",
+      "date": "2026-09-14",
+      "reward": 1,
+      "time": "2026-09-14T21:32",
+      "recordId": "mu1a8qedvh3"
+    },
+    {
+      "taskId": "mu2oukhsuub",
+      "date": "2026-09-15",
+      "reward": 5,
+      "time": "2026-09-15T21:09",
+      "recordId": "mu2oun48o2r"
+    },
+    {
+      "taskId": "mttjfeghohd",
+      "date": "2026-09-15",
+      "reward": 1,
+      "time": "2026-09-15T21:09",
+      "recordId": "mu2outubnhf"
+    },
+    {
+      "taskId": "mu2oukhsuub",
+      "date": "2026-09-16",
+      "reward": 5,
+      "time": "2026-09-16T21:44",
+      "recordId": "mu45k61q5jt"
+    },
+    {
+      "taskId": "mttjfeghohd",
+      "date": "2026-09-16",
+      "reward": 1,
+      "time": "2026-09-16T21:44",
+      "recordId": "mu45ka7t89q"
+    },
+    {
+      "taskId": "mu45kq3a4ju",
+      "date": "2026-09-16",
+      "reward": 2,
+      "time": "2026-09-16T21:45",
+      "recordId": "mu45kspre6q"
+    },
+    {
+      "taskId": "mu2oukhsuub",
+      "date": "2026-09-18",
+      "reward": 5,
+      "time": "2026-09-18T21:34",
+      "recordId": "mu7032nr0gb"
+    },
+    {
+      "taskId": "mu2oukhsuub",
+      "date": "2026-09-18",
+      "reward": 5,
+      "time": "2026-09-18T21:34",
+      "recordId": "mu70333hefp"
+    },
+    {
+      "taskId": "mu2oukhsuub",
+      "date": "2026-09-18",
+      "reward": 5,
+      "time": "2026-09-18T21:34",
+      "recordId": "mu7033jqmre"
+    },
+    {
+      "taskId": "mttjfppz3ee",
+      "date": "2026-09-18",
+      "reward": 2,
+      "time": "2026-09-18T21:35",
+      "recordId": "mu703hftaaa"
+    },
+    {
+      "taskId": "mttjfeghohd",
+      "date": "2026-09-18",
+      "reward": 1,
+      "time": "2026-09-18T21:35",
+      "recordId": "mu703o9k2a9"
+    },
+    {
+      "taskId": "mu2oukhsuub",
+      "date": "2026-09-18",
+      "reward": 5,
+      "time": "2026-09-18T21:35",
+      "recordId": "mu703ymov0y"
+    },
+    {
+      "taskId": "mu45kq3a4ju",
+      "date": "2026-09-18",
+      "reward": 2,
+      "time": "2026-09-18T21:36",
+      "recordId": "mu705bt3t8t"
+    },
+    {
+      "taskId": "mu2oukhsuub",
+      "date": "2026-09-21",
+      "reward": 5,
+      "time": "2026-09-21T21:02",
+      "recordId": "mub99ba08cn"
+    },
+    {
+      "taskId": "mttjfzs0lyh",
+      "date": "2026-09-23",
+      "reward": 1,
+      "time": "2026-09-23T21:16",
+      "recordId": "mue4mkvmznf"
+    },
+    {
+      "taskId": "mttjfzs0lyh",
+      "date": "2026-09-23",
+      "reward": 1,
+      "time": "2026-09-23T21:16",
+      "recordId": "mue4mlbsssx"
+    },
+    {
+      "taskId": "mttjfeghohd",
+      "date": "2026-09-23",
+      "reward": 1,
+      "time": "2026-09-23T21:16",
+      "recordId": "mue4mwevkrs"
+    },
+    {
+      "taskId": "mu2oukhsuub",
+      "date": "2026-09-23",
+      "reward": 5,
+      "time": "2026-09-23T21:16",
+      "recordId": "mue4n1yd900"
+    },
+    {
+      "taskId": "mu2oukhsuub",
+      "date": "2026-09-27",
+      "reward": 5,
+      "time": "2026-09-27T21:17",
+      "recordId": "mujufr5fyd1"
+    },
+    {
+      "taskId": "mu2oukhsuub",
+      "date": "2026-09-27",
+      "reward": 5,
+      "time": "2026-09-27T21:17",
+      "recordId": "mujufs1s9qf"
+    },
+    {
+      "taskId": "mttjfzs0lyh",
+      "date": "2026-09-27",
+      "reward": 1,
+      "time": "2026-09-27T21:17",
+      "recordId": "mujug42obuz"
+    },
+    {
+      "taskId": "mttjfeghohd",
+      "date": "2026-09-27",
+      "reward": 1,
+      "time": "2026-09-27T21:18",
+      "recordId": "mujug8nirsr"
+    },
+    {
+      "taskId": "mu2oukhsuub",
+      "date": "2026-09-27",
+      "reward": 5,
+      "time": "2026-09-27T21:18",
+      "recordId": "mujuggmzrmh"
+    },
+    {
+      "taskId": "mu2oukhsuub",
+      "date": "2026-09-30",
+      "reward": 5,
+      "time": "2026-09-30T12:51",
+      "recordId": "munmo2avnyf"
+    },
+    {
+      "taskId": "mttjfzs0lyh",
+      "date": "2026-10-07",
+      "reward": 1,
+      "time": "2026-10-07T17:36",
+      "recordId": "muxwx7ge9gi"
+    },
+    {
+      "taskId": "mttjfzs0lyh",
+      "date": "2026-10-07",
+      "reward": 1,
+      "time": "2026-10-07T17:36",
+      "recordId": "muxwx85udxo"
+    },
+    {
+      "taskId": "mttjfzs0lyh",
+      "date": "2026-10-07",
+      "reward": 1,
+      "time": "2026-10-07T17:36",
+      "recordId": "muxwx8rjpxn"
+    },
+    {
+      "taskId": "mttjfzs0lyh",
+      "date": "2026-10-07",
+      "reward": 1,
+      "time": "2026-10-07T17:36",
+      "recordId": "muxwx9sln0f"
+    },
+    {
+      "taskId": "mttjfzs0lyh",
+      "date": "2026-10-07",
+      "reward": 1,
+      "time": "2026-10-07T17:36",
+      "recordId": "muxwxaqu9id"
+    },
+    {
+      "taskId": "mu2oukhsuub",
+      "date": "2026-10-07",
+      "reward": 5,
+      "time": "2026-10-07T17:36",
+      "recordId": "muxwxjgaey8"
+    },
+    {
+      "taskId": "mttjfeghohd",
+      "date": "2026-10-07",
+      "reward": 1,
+      "time": "2026-10-07T17:36",
+      "recordId": "muxwxlngasr"
+    },
+    {
+      "taskId": "mttjfzs0lyh",
+      "date": "2026-10-09",
+      "reward": 1,
+      "time": "2026-10-09T20:23",
+      "recordId": "mv0xrt59c77"
+    },
+    {
+      "taskId": "mttjfeghohd",
+      "date": "2026-10-09",
+      "reward": 1,
+      "time": "2026-10-09T20:23",
+      "recordId": "mv0xrwrfmdo"
+    },
+    {
+      "taskId": "mttjfeghohd",
+      "date": "2026-10-11",
+      "reward": 1,
+      "time": "2026-10-11T21:27",
+      "recordId": "mv3uy9mc89z"
+    },
+    {
+      "taskId": "mttjfzs0lyh",
+      "date": "2026-10-11",
+      "reward": 1,
+      "time": "2026-10-11T21:27",
+      "recordId": "mv3uych41cg"
+    },
+    {
+      "taskId": "mttjfzs0lyh",
+      "date": "2026-10-11",
+      "reward": 1,
+      "time": "2026-10-11T21:27",
+      "recordId": "mv3uycz7stc"
+    },
+    {
+      "taskId": "mttjfzs0lyh",
+      "date": "2026-10-11",
+      "reward": 1,
+      "time": "2026-10-11T21:27",
+      "recordId": "mv3uylb63mj"
+    },
+    {
+      "taskId": "mu2oukhsuub",
+      "date": "2026-10-11",
+      "reward": 5,
+      "time": "2026-10-11T21:27",
+      "recordId": "mv3uyo6xbs0"
+    },
+    {
+      "taskId": "mu2oukhsuub",
+      "date": "2026-10-11",
+      "reward": 5,
+      "time": "2026-10-11T21:27",
+      "recordId": "mv3uyxao275"
+    },
+    {
+      "taskId": "mttjfzs0lyh",
+      "date": "2026-10-11",
+      "reward": 1,
+      "time": "2026-10-11T21:28",
+      "recordId": "mv3uz2un6t6"
+    }
+  ],
+  "startDate": "2026-09-09"
+}
