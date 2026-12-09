@@ -1,0 +1,2 @@
+# 数据文件按原样存储，不做行尾转换
+station/piggy.json -text
