@@ -156,8 +156,22 @@ def tab_link(name, href, current):
     return f'<a href="{href}"{klass}{state}><span>{html.escape(name)}</span></a>'
 
 
-def page_head(kicker, heading, lead):
+def crumb(items):
+    # 每一级都是链接。分隔和 class 要跟 learn.py 里的路径一致。
+    parts = []
+    last = len(items) - 1
+    for index, (name, href) in enumerate(items):
+        if index:
+            parts.append('<span class="crumb-sep" aria-hidden="true">›</span>')
+        current = ' aria-current="page"' if index == last else ""
+        parts.append(f'<a href="{html.escape(href)}"{current}>{html.escape(name)}</a>')
+    return f'<nav class="crumb" aria-label="路径">{"".join(parts)}</nav>'
+
+
+def page_head(kicker, heading, lead, trail=""):
     parts = ["<header class=\"page-head\">"]
+    if trail:
+        parts.append(trail)
     if kicker:
         parts.append(f'<p class="kicker">{html.escape(kicker)}</p>')
     parts.append(f"<h1>{html.escape(heading)}</h1>")
@@ -202,7 +216,7 @@ def module_body(module, query):
     if module["id"] == "work":
         return work.render(query)
     if module["id"] == "learn":
-        return learn.render(query)
+        return learn.render(query, module["name"])
     path = STATION / "pages" / f"{module['id']}.html"
     if path.is_file():
         return path.read_text(encoding="utf-8")
@@ -235,11 +249,23 @@ def render_home(station):
     )
 
 
+def module_trail(module, query):
+    href = f"/{module['id']}/"
+    if module["id"] == "learn" and (query.get("manage") or [""])[-1] == "1":
+        href = "/learn/?manage=1"
+    return crumb([("主页", "/"), (module["name"], href)])
+
+
 def render_module(station, module, query):
-    # 攒钱自己有整页横幅。外壳只留侧栏和底栏，避免两套标题叠在一起。
+    # 攒钱自己有整页横幅。外壳只留侧栏和底栏，不放路径，避免两套标题叠在一起。
     head = ""
     if module["id"] != "piggy":
-        head = page_head(module["group"] or "模块", module["name"], module["summary"])
+        head = page_head(
+            "",
+            module["name"],
+            module["summary"],
+            module_trail(module, query),
+        )
     return render(
         station,
         module["id"],
@@ -250,13 +276,18 @@ def render_module(station, module, query):
     )
 
 
-def render_missing(station):
+def render_missing(station, here="/"):
     return render(
         station,
         "",
         f'没有这一页 · {station["name"]}',
         "未找到",
-        page_head("", "没有这一页", "地址不对，或这个模块还没写进清单。"),
+        page_head(
+            "",
+            "没有这一页",
+            "地址不对，或这个模块还没写进清单。",
+            crumb([("主页", "/"), ("没有这一页", here or "/")]),
+        ),
         '<section class="placeholder"><p>回到首页可以看见现有的模块。</p></section>',
     )
 
@@ -305,7 +336,7 @@ class Handler(BaseHTTPRequestHandler):
                         return
                     self.respond(200, render_module(station, module, query))
                     return
-        self.respond(404, render_missing(station))
+        self.respond(404, render_missing(station, path))
 
     def do_POST(self):
         split = urlsplit(self.path)
@@ -326,7 +357,7 @@ class Handler(BaseHTTPRequestHandler):
             return
         if path.rstrip("/") != "/work":
             self.close_connection = True
-            self.respond(404, render_missing(station))
+            self.respond(404, render_missing(station, path))
             return
         fields = self.form_fields()
         if fields is None:

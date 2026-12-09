@@ -30,7 +30,7 @@ CROSS = (
 )
 
 
-def render(query):
+def render(query, name):
     manage = _first(query, "manage") == "1"
     error = _clean(_first(query, "error"))
     drop = _first(query, "drop")
@@ -40,7 +40,7 @@ def render(query):
         data = load()
     except ValueError as exc:
         return _broken(error or str(exc))
-    return _page(data, manage, error, drop)
+    return _page(data, manage, error, drop, name)
 
 
 def handle(content_type, body):
@@ -169,11 +169,11 @@ def _plain(value, label, limit):
     return text
 
 
-def _page(data, manage, error, drop):
+def _page(data, manage, error, drop, name):
     cards = data["cards"]
     notice = f'<p class="learn-error">{html.escape(error)}</p>' if error else ""
     band = _import_form() if manage else ""
-    panes = "".join(_panes(cards, None, "", manage, drop))
+    panes = "".join(_panes(cards, [], "", manage, drop, name))
     return (
         f'<div class="learn">{_tools(manage)}{notice}{band}'
         f'<section class="learn-home">{_home(cards, manage, drop)}</section>{panes}</div>'
@@ -206,32 +206,45 @@ def _home_card(card, index):
     )
 
 
-def _panes(cards, parent, prefix, manage, drop):
+def _panes(cards, ancestors, prefix, manage, drop, name):
     parts = []
     for index, card in enumerate(cards):
         path = f"{prefix}.{index}" if prefix else str(index)
         if not card["id"]:
             continue
-        parts.append(_pane(card, parent, path, manage, drop))
-        parts.append(_panes(card["cards"], card, path, manage, drop))
+        parts.append(_pane(card, ancestors, path, manage, drop, name))
+        parts.append(_panes(card["cards"], ancestors + [card], path, manage, drop, name))
     return "".join(parts)
 
 
-def _pane(card, parent, path, manage, drop):
-    if parent is None:
-        href = "/learn/?manage=1" if manage else "/learn/"
-        back = f'<a class="learn-back" href="{href}">全部主题</a>'
-    else:
-        back = (
-            f'<a class="learn-back" href="#{html.escape(parent["id"])}">'
-            f'{html.escape(parent["name"])}</a>'
-        )
+def _pane(card, ancestors, path, manage, drop, name):
     note = f'<p class="map-note">{html.escape(card["note"])}</p>' if card["note"] else ""
     extra = _pane_manage(card, path, drop) if manage else ""
     return (
         f'<section class="learn-pane" id="{html.escape(card["id"])}">'
-        f"{_tools(manage, card['id'])}{back}{note}{_map(card)}{extra}</section>"
+        f'<div class="learn-bar">{_trail(name, ancestors + [card], manage)}'
+        f"{_tools(manage, card['id'])}</div>"
+        f"{note}{_map(card)}{extra}</section>"
     )
+
+
+def _trail(name, chain, manage):
+    # 打开卡片时页头那条路径会藏起来，这里写出从主页到这张卡片的整条。
+    root = "/learn/?manage=1" if manage else "/learn/"
+    items = [("主页", "/"), (name, root)]
+    items.extend((node["name"], f"#{node['id']}") for node in chain)
+    return _crumb(items)
+
+
+def _crumb(items):
+    parts = []
+    last = len(items) - 1
+    for index, (label, href) in enumerate(items):
+        if index:
+            parts.append('<span class="crumb-sep" aria-hidden="true">›</span>')
+        current = ' aria-current="page"' if index == last else ""
+        parts.append(f'<a href="{html.escape(href)}"{current}>{html.escape(label)}</a>')
+    return f'<nav class="crumb" aria-label="路径">{"".join(parts)}</nav>'
 
 
 def _pane_manage(card, path, drop):

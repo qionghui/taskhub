@@ -6,6 +6,7 @@
 
 - `serve.py` 提供：读清单、套外壳、提供 `web/assets/`。工作计划另外由 `station/work.py` 读写 `station/work.json`。小孩学习由 `station/learn.py` 读写 `station/learn.json`；`GET /learn/?export=1` 原样下载这一份。任务调度由 `station/taskhub.py` 读写 `station/taskhub.db`，页面走 `/taskhub/`，接口走 `/api/v1/`。攒钱由 `station/piggy.py` 读写 `station/piggy.json`：`/piggy/` 套外壳，`/piggy/app/` 直接给出整页，`GET` 和 `POST /piggy/api/data` 读写这一份记录
 - 模块名单来自每次请求重新读取的清单，不要在代码里写死链接
+- 外壳页头有路径：主页，然后是当前模块，每一级都是链接。攒钱不放。小孩学习打开卡片时，整条路径写在卡片上，页头那条先藏起来，避免两套
 - 已在清单中的模块一律 200。没有页面文件时用统一占位，不要改成 404
 - 未知路径用「没有这一页」，不要回退成首页
 

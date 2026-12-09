@@ -24,6 +24,7 @@
 | 模块 | module | `modules` 里的一项，对应一个入口 |
 | 清单 | `modules.json` | 模块注册表，导航只认它 |
 | 外壳 | shell / `PAGE` | `serve.py` 里的整页：侧栏、顶栏、底栏、页头 |
+| 路径 | crumb | 页头上的「主页-模块-…」，每一级都能点。攒钱没有 |
 | 页面片段 | page | `station/pages/<id>.html`，只含中间内容 |
 | 分组 | group | 首页上的分组标题，可空 |
 | 状态 | status | 非空时首页显示徽章；空表示这项可用 |
